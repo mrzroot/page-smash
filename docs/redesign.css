@@ -28,3 +28,6 @@ html[data-theme] .hero .sticker{transform:none;animation:none;color:var(--ink);b
 html[data-theme] .hero h1{font-weight:900!important;text-shadow:none!important;line-height:1.08!important;letter-spacing:-.04em!important}
 html[dir=rtl][data-theme] .hero h1{letter-spacing:normal!important}
 html[data-theme] .hero h1 :is(.w,.r){text-shadow:none!important;-webkit-text-stroke:0!important}
+
+/* Phones: the logo, nav, theme and EN/FA switches must fit in 360px without sideways scroll. */
+@media (max-width:420px){.top .wrap{gap:10px}.top nav{gap:10px}}
